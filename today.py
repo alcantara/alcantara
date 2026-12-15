@@ -36,6 +36,7 @@ M = 64                    # page margin
 INPUT_SHOW = 2.3          # input appears only after the boot preloader ends
 FIRST_TYPE = 2.8          # typing starts shortly after the input shows
 TYPE_INTERVAL = 0.05      # seconds per typed character
+CHAR_W = 9                # px per char in the input (locked via textLength)
 TYPE_HOLD = 0.15          # pause after typing, before "enter"
 SPINNER_TIME = 0.42       # "Working…" duration per exchange
 
@@ -210,11 +211,16 @@ def build_svg(s, dark=True):
             prefix = esc(command[: i + 1])
             # All layers share delay=t0; the keyframe percentages alone carry
             # the per-character timing (appear at i*interval, vanish at next).
-            # The caret stays solid while typing (blinking is for idle only).
+            # The caret is a rect (not a glyph) positioned by textLength-locked
+            # char width, so it can never overlap the typed text in any font.
+            # It stays solid while typing (blinking is for idle only).
+            nchars = i + 1
             typed_layers.append(
                 f'<g class="{name}" style="animation-delay:{t0:.2f}s">'
-                f'<text x="{M + 52}" y="{input_y + 36}" class="mono" font-size="15" fill="{text_c}">'
-                f'{prefix}<tspan fill="{accent}">▌</tspan></text></g>'
+                f'<text x="{M + 52}" y="{input_y + 36}" class="mono" font-size="15" fill="{text_c}" '
+                f'textLength="{nchars * CHAR_W}" lengthAdjust="spacing">{prefix}</text>'
+                f'<rect x="{M + 52 + nchars * CHAR_W}" y="{input_y + 23}" width="{CHAR_W - 1.5}" '
+                f'height="17" fill="{accent}"/></g>'
             )
         return t0 + dur   # submit time
 
@@ -351,9 +357,9 @@ text {{ text-rendering: geometricPrecision; white-space: pre; }}
 <rect x="{M}" y="{input_y}" width="{WIDTH - 2 * M}" height="56" rx="10" fill="{input_bg}" stroke="{border}"/>
 <text x="{M + 18}" y="{input_y + 36}" class="mono" font-size="16" font-weight="700" fill="{accent}">❯</text>
 <g class="idleWin">
-<text x="{M + 52}" y="{input_y + 36}" class="mono" font-size="15" fill="{accent}"><tspan class="blink">▌</tspan></text>
+<rect x="{M + 52}" y="{input_y + 23}" width="{CHAR_W - 1.5}" height="17" fill="{accent}" class="blink"/>
 </g>
-<text x="{M + 52}" y="{input_y + 36}" class="mono idleStatic" font-size="15" fill="{accent}">▌</text>
+<rect x="{M + 52}" y="{input_y + 23}" width="{CHAR_W - 1.5}" height="17" fill="{accent}" class="idleStatic"/>
 {chr(10).join(typed_layers)}
 </g>
 </svg>

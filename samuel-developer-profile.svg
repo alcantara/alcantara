@@ -65,43 +65,43 @@ text { text-rendering: geometricPrecision; white-space: pre; }
 <rect x="64" y="666" width="1072" height="56" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="82" y="702" class="mono" font-size="16" font-weight="700" fill="#56cdf5">❯</text>
 <g class="idleWin">
-<text x="116" y="702" class="mono" font-size="15" fill="#56cdf5"><tspan class="blink">▌</tspan></text>
+<rect x="116" y="689" width="7.5" height="17" fill="#56cdf5" class="blink"/>
 </g>
-<text x="116" y="702" class="mono idleStatic" font-size="15" fill="#56cdf5">▌</text>
-<g class="tw0_0" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw0_1" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/a<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw0_2" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/ab<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw0_3" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/abo<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw0_4" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/abou<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw0_5" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/about<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw1_0" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw1_1" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/s<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw1_2" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/st<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw1_3" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/sta<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw1_4" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/stac<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw1_5" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/stack<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw2_0" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw2_1" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/p<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw2_2" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/pr<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw2_3" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/pro<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw2_4" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/proj<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw2_5" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/proje<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw2_6" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/projec<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw2_7" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/project<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw2_8" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/projects<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw3_0" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw3_1" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/s<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw3_2" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/st<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw3_3" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/sta<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw3_4" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/stat<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw3_5" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/stats<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw4_0" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw4_1" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/c<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw4_2" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/co<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw4_3" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/con<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw4_4" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/cont<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw4_5" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/conta<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw4_6" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/contac<tspan fill="#56cdf5">▌</tspan></text></g>
-<g class="tw4_7" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3">/contact<tspan fill="#56cdf5">▌</tspan></text></g>
+<rect x="116" y="689" width="7.5" height="17" fill="#56cdf5" class="idleStatic"/>
+<g class="tw0_0" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="9" lengthAdjust="spacing">/</text><rect x="125" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw0_1" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="18" lengthAdjust="spacing">/a</text><rect x="134" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw0_2" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="27" lengthAdjust="spacing">/ab</text><rect x="143" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw0_3" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="36" lengthAdjust="spacing">/abo</text><rect x="152" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw0_4" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="45" lengthAdjust="spacing">/abou</text><rect x="161" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw0_5" style="animation-delay:2.80s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="54" lengthAdjust="spacing">/about</text><rect x="170" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw1_0" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="9" lengthAdjust="spacing">/</text><rect x="125" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw1_1" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="18" lengthAdjust="spacing">/s</text><rect x="134" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw1_2" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="27" lengthAdjust="spacing">/st</text><rect x="143" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw1_3" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="36" lengthAdjust="spacing">/sta</text><rect x="152" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw1_4" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="45" lengthAdjust="spacing">/stac</text><rect x="161" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw1_5" style="animation-delay:4.67s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="54" lengthAdjust="spacing">/stack</text><rect x="170" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw2_0" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="9" lengthAdjust="spacing">/</text><rect x="125" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw2_1" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="18" lengthAdjust="spacing">/p</text><rect x="134" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw2_2" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="27" lengthAdjust="spacing">/pr</text><rect x="143" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw2_3" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="36" lengthAdjust="spacing">/pro</text><rect x="152" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw2_4" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="45" lengthAdjust="spacing">/proj</text><rect x="161" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw2_5" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="54" lengthAdjust="spacing">/proje</text><rect x="170" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw2_6" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="63" lengthAdjust="spacing">/projec</text><rect x="179" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw2_7" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="72" lengthAdjust="spacing">/project</text><rect x="188" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw2_8" style="animation-delay:6.54s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="81" lengthAdjust="spacing">/projects</text><rect x="197" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw3_0" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="9" lengthAdjust="spacing">/</text><rect x="125" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw3_1" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="18" lengthAdjust="spacing">/s</text><rect x="134" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw3_2" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="27" lengthAdjust="spacing">/st</text><rect x="143" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw3_3" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="36" lengthAdjust="spacing">/sta</text><rect x="152" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw3_4" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="45" lengthAdjust="spacing">/stat</text><rect x="161" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw3_5" style="animation-delay:8.46s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="54" lengthAdjust="spacing">/stats</text><rect x="170" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw4_0" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="9" lengthAdjust="spacing">/</text><rect x="125" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw4_1" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="18" lengthAdjust="spacing">/c</text><rect x="134" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw4_2" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="27" lengthAdjust="spacing">/co</text><rect x="143" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw4_3" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="36" lengthAdjust="spacing">/con</text><rect x="152" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw4_4" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="45" lengthAdjust="spacing">/cont</text><rect x="161" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw4_5" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="54" lengthAdjust="spacing">/conta</text><rect x="170" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw4_6" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="63" lengthAdjust="spacing">/contac</text><rect x="179" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
+<g class="tw4_7" style="animation-delay:10.23s"><text x="116" y="702" class="mono" font-size="15" fill="#e6edf3" textLength="72" lengthAdjust="spacing">/contact</text><rect x="188" y="689" width="7.5" height="17" fill="#56cdf5"/></g>
 </g>
 </svg>
