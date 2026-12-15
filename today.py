@@ -97,10 +97,9 @@ def get_stats():
     stars = sum(r.get("stargazers_count", 0) for r in repos)
     lang_bytes, total_bytes = {}, 0
     for repo in repos:
-        try:
-            languages = fetch(f"/repos/{USER_NAME}/{repo['name']}/languages") or {}
-        except Exception:  # one bad repo must not lose every other stat
-            continue
+        # Any failure here (rate-limit mid-run) would produce partial,
+        # wrong totals — better to raise and let main() use the fallback.
+        languages = fetch(f"/repos/{USER_NAME}/{repo['name']}/languages") or {}
         for lang, size in languages.items():
             lang_bytes[lang] = lang_bytes.get(lang, 0) + size
             total_bytes += size
@@ -209,10 +208,13 @@ def build_svg(s, dark=True):
             css_extra.append(f"@keyframes {name} {{ {stops} }}")
             css_extra.append(f".{name} {{ animation: {name} {dur:.2f}s linear both; }}")
             prefix = esc(command[: i + 1])
+            # All layers share delay=t0; the keyframe percentages alone carry
+            # the per-character timing (appear at i*interval, vanish at next).
+            # The caret stays solid while typing (blinking is for idle only).
             typed_layers.append(
-                f'<g class="{name}" style="animation-delay:{t0 + i * TYPE_INTERVAL:.2f}s">'
+                f'<g class="{name}" style="animation-delay:{t0:.2f}s">'
                 f'<text x="{M + 52}" y="{input_y + 36}" class="mono" font-size="15" fill="{text_c}">'
-                f'{prefix}<tspan class="blink" fill="{accent}">▌</tspan></text></g>'
+                f'{prefix}<tspan fill="{accent}">▌</tspan></text></g>'
             )
         return t0 + dur   # submit time
 
