@@ -7,7 +7,7 @@ standalone copy of the dark one). The animation plays like a CLI chat:
     mounting workspace ........ ok      (boot preloader runs first)
     loading stack & projects .. ok
     ❯ ready ▌                           (then it fades away)
-    ❯ ▍ try "/about" · …              (input box appears, idle)
+    ❯ ▍                               (input box appears, idle)
     ❯ /about                          (typewriter types, then "sends")
     ⬢ Working…                        (hexagon spinner)
     ⏺ Samuel Alcântara                (assistant answer)
@@ -55,7 +55,6 @@ TAGLINE = "building APIs that are safe to retry and easy to maintain"
 PROJECTS_1 = "pos-api · erp-api · crm-api · rag-api"
 PROJECTS_2 = "llm-integration-api · idempotency-service-api"
 PORTFOLIO = "alcantara-samuel.info"
-PLACEHOLDER = 'try "/about" · "/stack" · "/projects" · "/stats" · "/contact"'
 
 
 def fetch(path):
@@ -153,7 +152,7 @@ def build_svg(s, dark=True):
 
     # Input position is known upfront: each exchange takes 82 + (lines-1)*22 px.
     input_y = 88 + sum(82 + (n - 1) * 22 for n in (3, 3, 2, 2, 2)) + 14
-    HEIGHT = input_y + 56 + 38        # room for the status line under the input
+    HEIGHT = input_y + 56 + 20
 
     # ---- schedule + transcript + typewriter layers ----
     css_extra = []
@@ -351,12 +350,9 @@ text {{ text-rendering: geometricPrecision; white-space: pre; }}
 <text x="{M + 18}" y="{input_y + 36}" class="mono" font-size="16" font-weight="700" fill="{accent}">❯</text>
 <g class="idleWin">
 <text x="{M + 52}" y="{input_y + 36}" class="mono" font-size="15" fill="{accent}"><tspan class="blink">▌</tspan></text>
-<text x="{M + 66}" y="{input_y + 36}" class="mono" font-size="13.5" fill="{faint}">{PLACEHOLDER}</text>
 </g>
-<text x="{M + 52}" y="{input_y + 36}" class="mono idleStatic" font-size="13.5" fill="{faint}">▌ {PLACEHOLDER}</text>
+<text x="{M + 52}" y="{input_y + 36}" class="mono idleStatic" font-size="15" fill="{accent}">▌</text>
 {chr(10).join(typed_layers)}
-<text x="{M}" y="{input_y + 78}" class="mono" font-size="10.5" fill="{faint}">inspired by claude code · generated daily by today.py</text>
-<text x="{WIDTH - M}" y="{input_y + 78}" text-anchor="end" class="mono" font-size="10.5" fill="{faint}">github.com/{esc(s['login'])}</text>
 </g>
 </svg>
 """
