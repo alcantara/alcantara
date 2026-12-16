@@ -10,7 +10,7 @@ standalone copy of the dark one). The animation plays like a CLI chat:
     ❯ ▍                               (input box appears, idle)
     ❯ /about                          (typewriter types, then "sends")
     ⬢ Working…                        (hexagon spinner)
-    ⏺ Samuel Alcântara                (assistant answer)
+    ● Samuel Alcântara                (assistant answer, drawn circle)
     ⎿ Computer Science Student | AI Engineer
     … repeats for /stack /projects /stats /contact, ends idle at ❯ ▍
 
@@ -169,15 +169,23 @@ def build_svg(s, dark=True):
         )
 
     def line_group(y, delay, bullet, bullet_fill, parts, bullet_size=15):
-        """One assistant line: ⏺/⎿ at margin, parts = [(dx, text, fill, size, weight)]."""
+        """One assistant line: dot/⎿ at margin, parts = [(dx, text, fill, size, weight)]."""
         inner = "".join(
             f'<text x="{M + dx}" y="{y}" class="mono" font-size="{size}" font-weight="{weight}" fill="{fill}">{text}</text>'
             for dx, text, fill, size, weight in parts
         )
+        # The ⏺ bullet is drawn as a shape instead of a text glyph: U+23FA
+        # renders as a colored emoji (record button) in mobile emoji fonts.
+        if bullet == "⏺":
+            marker = f'<circle cx="{M + 8}" cy="{y - 5}" r="5" fill="{bullet_fill}"/>'
+        else:
+            marker = (
+                f'<text x="{M}" y="{y}" class="mono" font-size="{bullet_size}" '
+                f'fill="{bullet_fill}">{bullet}</text>'
+            )
         return (
             f'<g class="fu" style="animation-delay:{delay:.2f}s">'
-            f'<text x="{M}" y="{y}" class="mono" font-size="{bullet_size}" fill="{bullet_fill}">{bullet}</text>'
-            f"{inner}</g>"
+            f"{marker}{inner}</g>"
         )
 
     def typed(command, t0, idx):
