@@ -22,9 +22,6 @@ Computer Science student and AI engineer building backend APIs that are safe to 
 - [**rag-api**](https://github.com/alcantara/rag-api) — provider-agnostic RAG: ingestion, embeddings, vector retrieval, answers with sources · TypeScript · Fastify · PostgreSQL + pgvector
 - [**idempotency-service-api**](https://github.com/alcantara/idempotency-service-api) — retry-safe operations with PostgreSQL idempotency keys · Python · [docs ↗](https://idempotency-service-api.onrender.com/docs/)
 - [**portfolio**](https://alcantara-samuel.info) — personal site · Next.js · TypeScript
-- [**apollo-14**](https://github.com/alcantara/apollo-14) — SPHEREx astronomy explorer frontend · React · TypeScript · [live ↗](https://apollo-14-xi.vercel.app)
-- [**env-validator-package**](https://github.com/alcantara/env-validator-package) — typed env config from a TypeScript schema, zero dependencies
-- [**pizzaria-web**](https://github.com/alcantara/pizzaria-web) — fictional pizzeria website · HTML · CSS · JavaScript · [live ↗](https://pizzaria-web-wheat.vercel.app)
 
 ## Stack
 
