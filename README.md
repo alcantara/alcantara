@@ -8,22 +8,3 @@
     </picture>
   </a>
 </p>
-
-[**portfolio**](https://alcantara-samuel.info) — personal site · Next.js · TypeScript
-
-## Projects
-
-- [**pos-api**](https://github.com/alcantara/pos-api) — point-of-sale API: transactional sales, inventory safety, idempotent sale creation, OAuth 2.0/OIDC · TypeScript · Fastify · Drizzle · Zod
-- [**erp-api**](https://github.com/alcantara/erp-api) — modular-monolith ERP: JWT auth, RBAC, transactional sales, background jobs, cached catalog · JavaScript · [docs ↗](https://erp-api-v35u.onrender.com/docs)
-- [**crm-api**](https://github.com/alcantara/crm-api) — multi-tenant CRM: companies, contacts, leads, deals; isolation, optimistic concurrency, cursor pagination · Bun · Fastify · TypeScript · PostgreSQL
-- [**llm-integration-api**](https://github.com/alcantara/llm-integration-api) — multi-tenant LLM gateway: unified OpenAI/Anthropic, API keys, SSE streaming, usage tracking, rate limiting · Bun · Fastify · TypeScript
-- [**rag-api**](https://github.com/alcantara/rag-api) — provider-agnostic RAG: ingestion, embeddings, vector retrieval, answers with sources · TypeScript · Fastify · PostgreSQL + pgvector
-- [**idempotency-service-api**](https://github.com/alcantara/idempotency-service-api) — retry-safe operations with PostgreSQL idempotency keys · Python · [docs ↗](https://idempotency-service-api.onrender.com/docs/)
-
-## Stack
-
-TypeScript · JavaScript · Python — Fastify · Bun · Next.js — PostgreSQL · Redis · SQLite
-
----
-
-<p align="center"><sub><a href="https://github.com/alcantara">github.com/alcantara</a></sub></p>
