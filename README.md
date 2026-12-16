@@ -9,9 +9,7 @@
   </a>
 </p>
 
-Computer Science student and AI engineer building backend APIs that are safe to retry and easy to maintain — tenant isolation, RBAC, idempotency, transactions, tests, documented deployments.
-
-[alcantara-samuel.info](https://alcantara-samuel.info) · ask me about TypeScript APIs, Fastify, PostgreSQL and LLM/RAG
+[**portfolio**](https://alcantara-samuel.info) — personal site · Next.js · TypeScript
 
 ## Projects
 
@@ -21,7 +19,6 @@ Computer Science student and AI engineer building backend APIs that are safe to 
 - [**llm-integration-api**](https://github.com/alcantara/llm-integration-api) — multi-tenant LLM gateway: unified OpenAI/Anthropic, API keys, SSE streaming, usage tracking, rate limiting · Bun · Fastify · TypeScript
 - [**rag-api**](https://github.com/alcantara/rag-api) — provider-agnostic RAG: ingestion, embeddings, vector retrieval, answers with sources · TypeScript · Fastify · PostgreSQL + pgvector
 - [**idempotency-service-api**](https://github.com/alcantara/idempotency-service-api) — retry-safe operations with PostgreSQL idempotency keys · Python · [docs ↗](https://idempotency-service-api.onrender.com/docs/)
-- [**portfolio**](https://alcantara-samuel.info) — personal site · Next.js · TypeScript
 
 ## Stack
 
